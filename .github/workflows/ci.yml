@@ -1,0 +1,12 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shell syntax
+        run: bash -n scripts/send-owner.sh
+      - name: No credentials in repo
+        run: |
+          test ! -e data/session.json && test ! -e data/owner.json
