@@ -1,4 +1,6 @@
 # wechat-for-muse
+[工具合集站](https://everything-for-muse.cloud.run) · [主页](https://jinchuntan.com) · 邮箱 me@jinchuntan.com
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
